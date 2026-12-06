@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-06T18:43:00+00:00",
+  "generated_at": "2026-12-06T22:01:11+00:00",
   "dataset_id": "bids",
   "dataset_title": "Modular control of human movement during running: an open access data set",
   "modality": "emg",
@@ -206,7 +206,7 @@
       "study": "BidsEmg",
       "task": "Other",
       "device": "EMG",
-      "report": "bidsemg/bidsemg_light_20261206T184235Z_validation.html",
+      "report": "bidsemg/bidsemg_light_20261206T220104Z_validation.html",
       "snapshot_key": "bidsemg_light",
       "figures": {},
       "primary": null,
@@ -227,27 +227,27 @@
       "cache_root": "47ab033983113220",
       "complete": true
     },
-    "generated_at": "2026-12-06T18:42:35+00:00",
-    "invocation_id": "20216132e1924a0ba76bc15fe77f0ec5",
+    "generated_at": "2026-12-06T22:01:04+00:00",
+    "invocation_id": "4bf5b6ad304b4580a8b307bcf6866cbf",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00024819374084472656,
-        "overview": 0.00096932053565979,
-        "data_volume": 0.0028335154056549072,
-        "study_overview": 7.927917927503586,
-        "sensor3d": 0.00023669004440307617,
-        "events": 0.012721151113510132,
-        "evoked": 3.9637088775634766e-06,
-        "decoding": 2.995133399963379e-06,
-        "drop_grid": 2.0116567611694336e-06,
-        "encoding": 2.3543834686279297e-06,
-        "connectivity": 2.6673078536987305e-06,
-        "config": 0.33043166995048523,
-        "runtime": 0.00017540156841278076
+        "verdict": 0.0002576049882918596,
+        "overview": 0.0008073269855231047,
+        "data_volume": 0.0023297930601984262,
+        "study_overview": 0.2866807458922267,
+        "sensor3d": 0.0001366250216960907,
+        "events": 0.0105897958856076,
+        "evoked": 3.0349474400281906e-06,
+        "decoding": 2.2598542273044586e-06,
+        "drop_grid": 1.844950020313263e-06,
+        "encoding": 1.695007085800171e-06,
+        "connectivity": 1.3050157576799393e-06,
+        "config": 0.005773572018370032,
+        "runtime": 0.00012481515295803547
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-06T18:42:35+00:00",
+      "recorded_at": "2026-12-06T22:01:04+00:00",
       "context": {
         "study": "BidsEmg",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "auto",
         "analysis": "a961915e0f529822e46cd5d44041c6d7ee9cc5c9e56c6179691ce805119ec8c1"
       },
-      "total_s": 16.339574366807938,
-      "accounted_s": 9.326897710561752,
-      "overhead_s": 7.012676656246185,
+      "total_s": 1.064607931068167,
+      "accounted_s": 0.8610003688372672,
+      "overhead_s": 0.20360756223089993,
       "phases": {
-        "events loading (Study.run)": 0.4560522735118866,
-        "events url map": 0.10654637217521667,
-        "figures build": 0.0025573372840881348,
-        "verdict": 0.0006861686706542969,
-        "report + figures": 8.761055558919907
+        "events loading (Study.run)": 0.4118440099991858,
+        "events url map": 0.08631359902210534,
+        "figures build": 0.0017664788756519556,
+        "verdict": 0.00026290910318493843,
+        "report + figures": 0.36081337183713913
       },
       "steps": {}
     },
-    "single_file_report": "bidsemg/bidsemg_light_20261206T184235Z_validation.single.html"
+    "single_file_report": "bidsemg/bidsemg_light_20261206T220104Z_validation.single.html"
   },
   "failures": []
 }

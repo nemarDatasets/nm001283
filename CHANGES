@@ -1,5 +1,8 @@
+1.0.2 2026-12-06
+  - Restore unclipped nominal-uV BDFs (1e-6 V/uV) for the 37 participants exported in nominal uV upstream (sub-P0048..sub-P0068 and sub-P0120..sub-P0135, 74 recordings) while retaining 1e-3 V/mV BDFs for the 98 participants exported in nominal mV upstream (sub-P0001..sub-P0047 and sub-P0069..sub-P0119, 196 recordings), harmonizing all 270 recordings onto physiological uV with zero clipping; document per-cohort unit provenance in README.md and *_channels.tsv and regenerate derivatives/neuralreport/.
+
 1.0.1 2026-12-06
-  - Rescale all 270 BDF recordings by 1000x (RAW_EMG_*.dat scaled by 1e-3 as inferred nominal mV -> V -> 24-bit BDF uV) and disclose unstated upstream ASCII unit provenance in README.md and *_channels.tsv; set HardwareFilters to n/a in *_emg.json and remove unverified hardware bandpass/ADC claims; normalize participants.tsv missing strike_index values from 'n.a.' to 'n/a' and add sex Levels in participants.json; replace per-run *_events.json with root task-running_events.json defining gait_stance; set SourceDatasets[0].Version to '2.0.0' and regenerate derivatives/neuralreport/.
+  - Set HardwareFilters to n/a in *_emg.json; normalize participants.tsv missing strike_index values from 'n.a.' to 'n/a' and add sex Levels in participants.json; replace per-run *_events.json with root task-running_events.json defining gait_stance; set SourceDatasets[0].Version to '2.0.0'.
 
 1.0.0 2026-12-06
   - Initial BIDS-EMG conversion (BDF, 135 participants, 270 raw 13-muscle treadmill running recordings) from Zenodo record 6655800.

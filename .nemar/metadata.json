@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Alessandro Santuz": {
+      "orcid": "0000-0002-6577-5101",
+      "affiliations": [
+        {
+          "name": "Humboldt-Universität zu Berlin"
+        }
+      ]
+    },
+    "Antonis Ekizos": {},
+    "Lars Janshen": {},
+    "Falk Mersmann": {},
+    "Sebastian Bohm": {},
+    "Vasilios Baltzopoulos": {},
+    "Adamantios Arampatzis": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6655800",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fphys.2018.01509",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001283",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001283",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Modular control of human movement during running: an open access data set",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "303 MB (272 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Continuous 1000 Hz wireless surface electromyography recordings from 13 right lower-limb muscles in 135 healthy young adults running on a treadmill, with two 30-second trials per participant. The release includes synchronized right-foot touchdown and stance-duration event markers. It supports studies of modular motor control and muscle synergies during running, and is converted to BIDS-EMG from an open Zenodo data set.",
+  "methods_description": "Surface EMG was recorded with a 16-channel wireless bipolar system (myon m320) at 1000 Hz using Ag/AgCl wet-gel electrodes placed according to SENIAM guidelines. Thirteen right lower-limb muscles were recorded during treadmill running. Source values in microvolts were converted to Volts and stored as 24-bit BDF, and gait stance events were imported from cycle-time tables.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Running",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012420"
+    },
+    {
+      "term": "muscle synergies"
+    },
+    {
+      "term": "modular motor control"
+    },
+    {
+      "term": "treadmill locomotion"
+    },
+    {
+      "term": "gait"
+    }
+  ],
+  "source_hash": "b3e680cc7740c037a5bcd987ed630c007cda1465094d415aad4449931c58c68b"
+}

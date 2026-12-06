@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EMG conversion (BDF, 135 participants, 270 raw 13-muscle treadmill running recordings) from Zenodo record 6655800.

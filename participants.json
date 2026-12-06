@@ -1,0 +1,31 @@
+{
+  "sex": {
+    "Description": "Biological sex of participant (M=male, F=female)"
+  },
+  "age": {
+    "Description": "Age of participant",
+    "Units": "years"
+  },
+  "height_cm": {
+    "Description": "Body height",
+    "Units": "cm"
+  },
+  "weight_kg": {
+    "Description": "Body mass",
+    "Units": "kg"
+  },
+  "running_speed_m_s": {
+    "Description": "Treadmill running speed",
+    "Units": "m/s"
+  },
+  "speed_protocol": {
+    "Description": "Running speed selection protocol",
+    "Levels": {
+      "PR": "Preferred speed",
+      "FX": "Fixed predefined speed"
+    }
+  },
+  "strike_index": {
+    "Description": "Right foot strike index (0=rearfoot, 1=forefoot; unavailable for P0015-P0032)"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "Name": "Modular control of human movement during running: an open access data set",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Alessandro Santuz",
+    "Antonis Ekizos",
+    "Lars Janshen",
+    "Falk Mersmann",
+    "Sebastian Bohm",
+    "Vasilios Baltzopoulos",
+    "Adamantios Arampatzis"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "This study was reviewed and approved by the Ethics Committee of the Humboldt-Universität zu Berlin. All the participants gave written informed consent for the experimental procedure, in accordance with the Declaration of Helsinki."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fphys.2018.01509"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/6655800",
+      "DOI": "10.5281/zenodo.6655800"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

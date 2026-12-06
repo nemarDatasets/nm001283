@@ -1,0 +1,27 @@
+{
+  "TaskName": "Treadmill Running",
+  "Manufacturer": "myon AG",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 29.999,
+  "RecordingType": "continuous",
+  "EMGReference": "bipolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Wireless bipolar wet-gel Ag/AgCl electrodes (Ambu BlueSensor N-00-S/25) placed on 13 right lower-limb muscles per SENIAM guidelines.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 13,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "30-second treadmill running trial (speed=3.0 m/s, protocol=FX)",
+  "ManufacturersModelName": "myon m320",
+  "HardwareFilters": {
+    "Bandpass": {
+      "LowerCutoffHz": 5.0,
+      "UpperCutoffHz": 500.0
+    }
+  }
+}

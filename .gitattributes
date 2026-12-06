@@ -1,0 +1,3 @@
+
+*.html annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing

@@ -1,6 +1,10 @@
 {
   "sex": {
-    "Description": "Biological sex of participant (M=male, F=female)"
+    "Description": "Biological sex of participant",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
   },
   "age": {
     "Description": "Age of participant",
@@ -26,6 +30,6 @@
     }
   },
   "strike_index": {
-    "Description": "Right foot strike index (0=rearfoot, 1=forefoot; unavailable for P0015-P0032)"
+    "Description": "Right foot strike index (0=rearfoot, 1=forefoot; n/a where unavailable in upstream participants_data.dat for P0015-P0032)"
   }
 }

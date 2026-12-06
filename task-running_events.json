@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "Right-foot treadmill touchdown onset time imported from CYCLE_TIMES_<Code>_<run>.dat",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Right-foot stance interval duration from touchdown to toe-off imported from CYCLE_TIMES_<Code>_<run>.dat",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Gait cycle event category",
+    "Levels": {
+      "gait_stance": "Right-foot treadmill stance interval (touchdown onset to toe-off duration) recorded at 1000 Hz from CYCLE_TIMES_<Code>_<run>.dat"
+    }
+  },
+  "value": {
+    "Description": "Integer event marker code exported for gait_stance"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample index in 1000 Hz sEMG recording corresponding to touchdown onset"
+  }
+}

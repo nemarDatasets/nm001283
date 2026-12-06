@@ -2,26 +2,25 @@
 
 ## Overview
 
-Continuous 1000 Hz wireless surface electromyography (sEMG) recordings from 13 right lower-limb muscles across 135 healthy young adults running on a treadmill (two 30-second trials per participant = 270 recordings, 2.25 total hours, 10,852 gait-stance event markers), converted to BIDS-EMG (`*.bdf`) from version-pinned Zenodo record `6655800` (`10.5281/zenodo.6655800`; Santuz et al., 2018).
+Continuous 1000 Hz wireless surface electromyography (sEMG) recordings from 13 right lower-limb muscles across all 135 healthy young adults (`78` males, `57` females; two 30-second treadmill running trials per participant = 270 recordings, 2.25 total hours, 10,852 gait-stance event markers), converted to 24-bit BIDS-EMG (`*.bdf`, `DatasetType = "raw"`) from version-pinned Zenodo record `6655800` (`10.5281/zenodo.6655800`, Version `2.0.0`, concept `10.5281/zenodo.1254380`, `CC-BY-4.0`; Santuz et al., 2018, *Front. Physiol.*).
 
 ## Subset Scope and Repository Provenance
 
-This NEMAR BIDS-EMG release includes all 135 participants (`sub-P0001` through `sub-P0135`) and converts the 270 continuous raw surface EMG time-series files (`EMG/Raw/ASCII/RAW_EMG_*.dat`) together with the synchronized right-foot touchdown and stance-duration tables (`Gait cycle parameters/ASCII/CYCLE_TIMES_*.dat`) and participant metadata (`participants_data.dat`). Upstream non-raw / derived artifacts in `dataset.rar` and the record root—specifically derived muscle-synergy non-negative matrix factorization weights and activations (`Muscle synergies/`, `SYNS*`), pre-filtered EMG tables (`FILT_EMG*`), `.RData` workspaces (`RAW_DATA.RData`, `participants_data.RData`), `Example.rar`, and R analysis scripts (`R code/`, `fun_synsNMFn.R`)—are omitted so this repository contains strictly raw BIDS-EMG recordings and event metadata.
+This NEMAR BIDS-EMG release includes all 135 participants (`sub-P0001` through `sub-P0135`) enrolled in Santuz et al. (2018) and converts the 270 continuous raw surface EMG time-series files (`EMG/Raw/ASCII/RAW_EMG_*.dat`) together with synchronized right-foot touchdown and stance-duration tables (`Gait cycle parameters/ASCII/CYCLE_TIMES_*.dat`) and participant metadata (`participants_data.dat`, mapping upstream `"n.a."` missing foot-strike entries for `sub-P0015`–`sub-P0032` to BIDS `"n/a"`). Upstream derived artifacts in `dataset.rar` and the record root—derived muscle-synergy non-negative matrix factorization weights and activations (`Muscle synergies/`, `SYNS*`), pre-filtered EMG tables (`FILT_EMG*`), `.RData` workspaces (`RAW_DATA.RData`, `participants_data.RData`), `Example.rar`, and R analysis scripts (`R code/`, `fun_synsNMFn.R`)—are omitted so this repository contains strictly raw BIDS-EMG recordings and event metadata.
 
-## Acquisition and Conversion Details
+## Acquisition, Filter Provenance, and Inferred Unit Scaling
 
-- **Hardware**: 16-channel wireless bipolar surface EMG system (`myon m320`, myon AG, Schwarzenberg, Switzerland) sampled at `1000 Hz` (`PowerLineFrequency = 50 Hz`, hardware analog bandpass `5–500 Hz`), using wet-gel Ag/AgCl electrodes (Ambu BlueSensor N-00-S/25) placed according to SENIAM guidelines (`EMGPlacementScheme = "Other"`).
+- **Hardware**: 16-channel wireless bipolar surface EMG system (`myon m320`, myon AG, Schwarzenberg, Switzerland) sampled at `1000 Hz` (`PowerLineFrequency = 50 Hz`), using wet-gel Ag/AgCl electrodes (Ambu BlueSensor N-00-S/25) placed according to SENIAM guidelines (`EMGPlacementScheme = "Other"`). Because neither Santuz et al. (2018, `PMC6216155`) nor Zenodo record `6655800` states analog hardware bandpass cutoff frequencies for the raw ASCII exports, `HardwareFilters` in `*_emg.json` and `low_cutoff` / `high_cutoff` in `*_channels.tsv` are set to `"n/a"`.
 - **Channels (13 right lower-limb muscles)**: `ME` (Gluteus medius), `MA` (Gluteus maximus), `FL` (Tensor fasciae latae), `RF` (Rectus femoris), `VM` (Vastus medialis), `VL` (Vastus lateralis), `ST` (Semitendinosus), `BF` (Biceps femoris long head), `TA` (Tibialis anterior), `PL` (Peroneus longus), `GM` (Gastrocnemius medialis), `GL` (Gastrocnemius lateralis), and `SO` (Soleus).
-- **Units**: Calibrated microvolt values from the source ASCII files (`±3300 uV` ADC range) were multiplied by `1e-6` to Volts for lossless 24-bit BDF storage.
-- **Events**: Right-foot touchdown onset and stance duration (`trial_type = "gait_stance"`) were imported directly from `CYCLE_TIMES_<Code>_<run>.dat`.
+- **Inferred Unit Scaling (`uV` from Upstream Nominal `mV`)**: Neither Santuz et al. (2018, `PMC6216155`) nor Zenodo record `6655800` explicitly states the physical unit of the numerical values in `RAW_EMG_*.dat` (whose running amplitudes span approximately `±3.6`, consistent with nominal millivolts `mV`). During BIDS conversion (`v1.0.1`), `RAW_EMG_*.dat` values were multiplied by `1e-3` from inferred nominal `mV` to Volts and stored as 24-bit BDF `uV` (`units = "uV"` in `*_channels.tsv`); `uV` therefore reflects conversion from inferred nominal `mV` rather than an explicitly stated upstream unit string.
+- **Events**: Right-foot touchdown onset and stance duration (`trial_type = "gait_stance"`, documented in root `task-running_events.json`) were imported directly from `CYCLE_TIMES_<Code>_<run>.dat`.
 
 ## Ethics and Source Links
 
 - **Ethics**: "This study was reviewed and approved by the Ethics Committee of the Humboldt-Universität zu Berlin. All the participants gave written informed consent for the experimental procedure, in accordance with the Declaration of Helsinki." (`10.3389/fphys.2018.01509`, `PMC6216155`)
-- **Upstream Dataset (version-pinned)**: https://zenodo.org/records/6655800 (`doi:10.5281/zenodo.6655800`, CC-BY-4.0)
-- **Companion Article**: https://doi.org/10.3389/fphys.2018.01509
+- **Upstream Dataset (Version 2.0.0)**: https://zenodo.org/records/6655800 (`doi:10.5281/zenodo.6655800`, concept `doi:10.5281/zenodo.1254380`, `CC-BY-4.0`)
+- **Companion Article**: https://doi.org/10.3389/fphys.2018.01509 (`PMC6216155`)
 
 ## Derivatives
 
 - `derivatives/neuralreport/`: Automated quality-control summary (`report.html` self-contained inline SVG, `summary.json`, `dataset_description.json`, `README.md`; 0 external image assets) generated by `nemar-digest neural-report` (`NeuralReport`).
-

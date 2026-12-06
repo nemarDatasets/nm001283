@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Rescale all 270 BDF recordings by 1000x (RAW_EMG_*.dat scaled by 1e-3 as inferred nominal mV -> V -> 24-bit BDF uV) and disclose unstated upstream ASCII unit provenance in README.md and *_channels.tsv; set HardwareFilters to n/a in *_emg.json and remove unverified hardware bandpass/ADC claims; normalize participants.tsv missing strike_index values from 'n.a.' to 'n/a' and add sex Levels in participants.json; replace per-run *_events.json with root task-running_events.json defining gait_stance; set SourceDatasets[0].Version to '2.0.0' and regenerate derivatives/neuralreport/.
+
 1.0.0 2026-12-06
   - Initial BIDS-EMG conversion (BDF, 135 participants, 270 raw 13-muscle treadmill running recordings) from Zenodo record 6655800.

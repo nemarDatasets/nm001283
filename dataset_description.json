@@ -19,7 +19,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "This study was reviewed and approved by the Ethics Committee of the Humboldt-Universität zu Berlin. All the participants gave written informed consent for the experimental procedure, in accordance with the Declaration of Helsinki."
   ],
@@ -29,7 +29,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/6655800",
-      "DOI": "10.5281/zenodo.6655800"
+      "DOI": "10.5281/zenodo.6655800",
+      "Version": "2.0.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."

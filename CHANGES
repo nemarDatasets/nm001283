@@ -1,4 +1,4 @@
-1.0.2 2026-12-06
+1.0.2	2026-12-15
   - Restore unclipped nominal-uV BDFs (1e-6 V/uV) for the 37 participants exported in nominal uV upstream (sub-P0048..sub-P0068 and sub-P0120..sub-P0135, 74 recordings) while retaining 1e-3 V/mV BDFs for the 98 participants exported in nominal mV upstream (sub-P0001..sub-P0047 and sub-P0069..sub-P0119, 196 recordings), harmonizing all 270 recordings onto physiological uV with zero clipping; document per-cohort unit provenance in README.md and *_channels.tsv and regenerate derivatives/neuralreport/.
 
 1.0.1 2026-12-06

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Modular control of human movement during running: an open access data set",
-  "description": "Continuous 1000 Hz wireless surface electromyography (sEMG) recordings from 13 right lower-limb muscles in 135 healthy young adults during treadmill running, with two 30-second trials per participant (270 recordings). The release is converted to BIDS-EMG and includes right-foot touchdown and stance-duration event markers. It supports research on modular control of human movement and muscle synergies during running.",
-  "methods_description": "Sixteen-channel wireless bipolar surface EMG (myon m320) sampled at 1000 Hz with wet-gel Ag/AgCl electrodes placed according to SENIAM guidelines on 13 right lower-limb muscles. Participants ran on a treadmill for two 30-second trials. Gait events (foot touchdown and stance duration) were imported from cycle-time tables. Mixed upstream amplitude scales (mV and uV) were harmonized to uV in the BDF files.",
+  "description": "Continuous 1000 Hz wireless surface electromyography (sEMG) recordings from 13 right lower-limb muscles in 135 healthy young adults during treadmill running, with two 30-second trials per participant. The BIDS-EMG release includes raw recordings and synchronized gait-stance event markers (right-foot touchdown and stance duration). The data support the study of modular motor control and muscle synergies during human running.",
+  "methods_description": "A 16-channel wireless bipolar surface EMG system (myon m320) recorded at 1000 Hz from 13 right lower-limb muscles using Ag/AgCl wet-gel electrodes placed according to SENIAM guidelines. Participants ran on a treadmill for two 30-second trials. Right-foot touchdown and stance duration were imported from gait cycle tables. Recordings were converted to 24-bit BDF with amplitude units harmonized to microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -43,12 +43,10 @@
       "term": "motor control"
     },
     {
-      "term": "Locomotion",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
+      "term": "gait"
     },
     {
-      "term": "BIDS-EMG"
+      "term": "lower limb muscles"
     }
   ],
   "related_identifiers": [
@@ -91,7 +89,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "5e38172340f67dadb6a6c2bb2c2e56e931950083a8de6a474299e59e2de1fb4d"
+  "source_hash": "32baa9159b2874c46ed50f218aa7fe7936900e90f2860fc8cd6d5e77601a997a"
 }

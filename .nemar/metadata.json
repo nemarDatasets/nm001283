@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Modular control of human movement during running: an open access data set",
-  "description": "Continuous 1000 Hz wireless surface electromyography (sEMG) recordings from 13 right lower-limb muscles in 135 healthy young adults during treadmill running, with two 30-second trials per participant. The BIDS-EMG release includes raw recordings and synchronized right-foot touchdown and stance-duration event markers, and is intended to support studies of modular motor control and muscle synergies during locomotion.",
-  "methods_description": "Sixteen-channel wireless bipolar sEMG system (myon m320) sampled at 1000 Hz with wet-gel Ag/AgCl electrodes placed according to SENIAM guidelines. Thirteen right lower-limb muscles were recorded during two 30-second treadmill running trials. Gait events (foot touchdown and stance duration) were imported from cycle-time tables. Recordings were converted to 24-bit BDF with amplitudes harmonized to microvolts.",
+  "description": "Surface electromyography (sEMG) recordings from 13 right lower-limb muscles in 135 healthy young adults during treadmill running, with two 30-second trials per participant sampled at 1000 Hz. The dataset includes right-foot touchdown and stance-duration event markers. It supports study of modular motor control and muscle synergies during locomotion, and is a BIDS-EMG conversion of the original Zenodo release.",
+  "methods_description": "Wireless 16-channel bipolar sEMG (myon m320) was recorded at 1000 Hz with Ag/AgCl wet-gel electrodes placed according to SENIAM guidelines on 13 right lower-limb muscles during treadmill running. Gait-stance events were taken from right-foot touchdown and stance-duration tables. Raw ASCII exports were converted to 24-bit BDF, with mixed upstream unit scales harmonized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,18 +29,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "surface EMG"
-    },
-    {
       "term": "Running",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012420"
-    },
-    {
-      "term": "muscle synergies"
-    },
-    {
-      "term": "motor control"
     },
     {
       "term": "Gait",
@@ -48,7 +39,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
     },
     {
+      "term": "muscle synergies"
+    },
+    {
+      "term": "modular motor control"
+    },
+    {
       "term": "locomotion"
+    },
+    {
+      "term": "BIDS-EMG"
     }
   ],
   "related_identifiers": [
@@ -94,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "dd29d07044bdf363bd145a0a16360fa3245435f27ea829598782e927dba26e46"
+  "source_hash": "8e796e19451ea6848468be0cce36e7ea139ff3180241889136ad6d10c7added0"
 }

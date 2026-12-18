@@ -1,3 +1,6 @@
+1.0.5 2026-12-18
+  - Marked physical units as n/a (unknown) in *_channels.tsv and documented in README that original EMG export units are unconfirmed by the source.
+
 1.0.4 2026-12-16
   - Cure README/LICENSE/GeneratedBy metadata and sync Version.
 

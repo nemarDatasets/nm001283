@@ -1,4 +1,4 @@
-1.0.5 2026-12-18
+1.0.5 2026-12-19
   - Marked physical units as n/a (unknown) in *_channels.tsv and documented in README that original EMG export units are unconfirmed by the source.
 
 1.0.4 2026-12-16
@@ -15,3 +15,4 @@
 
 1.0.0 2026-12-06
   - Initial BIDS-EMG conversion (BDF, 135 participants, 270 raw 13-muscle treadmill running recordings) from Zenodo record 6655800.
+  - Made acquisition unit statements consistent with unknown source export units in README.

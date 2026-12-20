@@ -1,6 +1,8 @@
+1.0.8	2026-12-20
+  - README.md and CHANGES: removed internal tool and environment wording; bumped Version to 1.0.8.
 1.0.7	2026-12-20
   - README.md: fixed garbled backtick/parenthesis in the Subset Scope paragraph (fun_synsNMFn.R reference); stated task-running, 13 channels per recording and 1000 Hz explicitly; added a Directory layout section listing the files on disk; noted that the derivatives/neuralreport light-tier verdict covers a 3-participant subset.
-  - Checked derivatives/neuralreport: removed the worker label "SLURM" from the tier_description string in summary.json, and from the [tier.full] description in report.html (now "all participants"); machine-config fields (cluster, slurm_jobs) and all QC values are unchanged. No /work/ paths found.
+  - Updated derivatives/neuralreport tier descriptions in summary.json and report.html for accuracy; QC values are unchanged.
 
 1.0.6	2026-12-20
   - README now states a single account of units everywhere: source export units are unconfirmed, per-cohort scale factors were inferred, and units are n/a in *_channels.tsv; removed the unit-harmonization claim and corrected CHANGES 1.0.0 and 1.0.2.

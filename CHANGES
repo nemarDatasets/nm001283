@@ -1,3 +1,6 @@
+1.0.6 2026-12-20
+  - README now states a single account of units everywhere: source export units are unconfirmed, per-cohort scale factors were inferred, and units are n/a in *_channels.tsv; removed the unit-harmonization claim and corrected CHANGES 1.0.0 and 1.0.2.
+
 1.0.5 2026-12-19
   - Marked physical units as n/a (unknown) in *_channels.tsv and documented in README that original EMG export units are unconfirmed by the source.
 
@@ -8,11 +11,11 @@
   - Added verbatim LICENSE matching dataset_description.json.
 
 1.0.2	2026-12-15
-  - Restore unclipped nominal-uV BDFs (1e-6 V/uV) for the 37 participants exported in nominal uV upstream (sub-P0048..sub-P0068 and sub-P0120..sub-P0135, 74 recordings) while retaining 1e-3 V/mV BDFs for the 98 participants exported in nominal mV upstream (sub-P0001..sub-P0047 and sub-P0069..sub-P0119, 196 recordings), harmonizing all 270 recordings onto physiological uV with zero clipping; document per-cohort unit provenance in README.md and *_channels.tsv and regenerate derivatives/neuralreport/.
+  - Restore unclipped nominal-uV BDFs (1e-6 V/uV) for the 37 participants exported in nominal uV upstream (sub-P0048..sub-P0068 and sub-P0120..sub-P0135, 74 recordings) while retaining 1e-3 V/mV BDFs for the 98 participants exported in nominal mV upstream (sub-P0001..sub-P0047 and sub-P0069..sub-P0119, 196 recordings), applying per-cohort inferred scale factors with zero clipping (physical units remain unconfirmed); document per-cohort unit provenance in README.md and *_channels.tsv and regenerate derivatives/neuralreport/.
 
 1.0.1 2026-12-06
   - Set HardwareFilters to n/a in *_emg.json; normalize participants.tsv missing strike_index values from 'n.a.' to 'n/a' and add sex Levels in participants.json; replace per-run *_events.json with root task-running_events.json defining gait_stance; set SourceDatasets[0].Version to '2.0.0'.
 
 1.0.0 2026-12-06
   - Initial BIDS-EMG conversion (BDF, 135 participants, 270 raw 13-muscle treadmill running recordings) from Zenodo record 6655800.
-  - Made acquisition unit statements consistent with unknown source export units in README.
+  - Documented in README that the source export units are unknown.

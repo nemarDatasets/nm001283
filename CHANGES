@@ -1,5 +1,6 @@
 1.0.9	2026-12-21
   - *_channels.tsv: reworded channel descriptions for the 74 nominal-uV cohort recordings (sub-P0048..P0068, sub-P0120..P0135) to state inferred 1e-6 scaling with unconfirmed physical units (matching units=n/a); bumped Version to 1.0.9.
+  - 2026-12-21 (NEMAR admin, no data change): CHANGES 1.0.2 now calls the per-cohort nominal uV/mV export units inferred, matching README.md; README.md now describes derivatives/neuralreport/report.html as text and tables with no figures.
 1.0.8	2026-12-20
   - README.md and CHANGES: removed internal tool and environment wording; bumped Version to 1.0.8.
 1.0.7	2026-12-20

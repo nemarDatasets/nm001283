@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001283-blue)](https://doi.org/10.82901/nemar.nm001283)
+
 # Modular control of human movement during running: an open access data set
 
 ## Overview
